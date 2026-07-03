@@ -37,7 +37,7 @@ while True:
 print("=" * 10 + "Summary" + "=" * 10)
 for room_name, area in rooms_dict.items():
     print(f"{room_name}" + "." * 20 + f"{area:.2f} sf")
-print("-" * 10)
+print("-" * 20)
 print(f"\nRooms Calculated: {count_rooms} ")
 print(f"\nTotal Square Footage of all rooms is {running_total_sf:.2f}sf ")
     
